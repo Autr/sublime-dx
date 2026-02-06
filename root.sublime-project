@@ -1,0 +1,96 @@
+{
+  "folders": [
+    {
+      "name": "sublime-dx-mono",
+      "path": "."
+    }
+  ],
+  "settings": {
+
+    "index_files": true,
+    "theme": "auto",
+    "color_scheme": "Catppuccin Frappe.sublime-color-scheme",
+    "dark_theme": "Default.sublime-theme",
+    "light_theme": "Default.sublime-theme",
+    "font_size": 13,
+    "word_wrap": true,
+    "show_full_path": true,
+    "python_interpreter": "3.8",
+    "highlight_line": true,
+    "auto_complete_use_index": false,
+    "auto_complete_use_history": false,
+    "auto_complete_selector": "meta.tag, source - comment - string.quoted",
+    
+    "LSP": {
+      "LSP-eslint": {
+        "command": [
+          "node",
+          "${server_path}",
+          "--stdio"
+        ],
+        "enabled": true,
+        "selector": "source.js | source.mjs | source.cjs | text.html.svelte | text.html.markdown",
+        "settings": {
+          "eslint.experimental.useFlatConfig": true,
+          "eslint.validate": [
+            "javascript",
+            "javascriptreact",
+            "svelte",
+            "markdown"
+          ],
+          "eslint.workingDirectories": [
+            {
+              "mode": "auto"
+            }
+          ],
+          "nodePath": "~/.nvm/current/bin/node"
+        }
+      },
+      "LSP-typescript": {
+        "enabled": true,
+        "settings": {
+          "javascript.inlayHints.parameterNames.enabled": "all",
+          "typescript.inlayHints.parameterNames.enabled": "all", // nice visual help
+          "typescript.tsserver.maxTsServerMemory": 4096,
+
+          "typescript.preferences.importModuleSpecifierPreference": "non-relative",
+
+          "typescript.preferences.includeCompletionsForImportStatements": true, // autocomplete imports
+          "typescript.preferences.includeCompletionsForModuleExports": true, // suggest imported names
+
+          "typescript.suggest.paths": true, // autocomplete file paths
+
+          "typescript.suggest.completeFunctionCalls": true,
+          "javascript.suggest.completeFunctionCalls": true,
+
+          "completions": {
+            "completeFunctionCalls": true
+          },
+        }
+      },
+      "LSP-svelte": {
+        "enabled": true,
+        "settings": {
+          "svelte.plugin.typescript.enable": true,
+          // This helps filter out some of the internal noise
+          "svelte.plugin.typescript.diagnostics.enable": true
+        },
+        "initializationOptions": {
+          "configuration": {
+            "svelte": {
+              "plugin": {
+                "typescript": {
+                  "hover": true,
+                  "completions": {
+                    "enable": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "SublimeLinter.linters.eslint.working_directory": "${folder}"
+  }
+}

@@ -1,0 +1,10 @@
+/*
+.DS_Store
+!/.gitignore
+!/eslint.config.js
+!/package.json
+!/README.md
+!/exts.sh
+!/root.sublime-project
+!/turner-*.jpg
+!/tools

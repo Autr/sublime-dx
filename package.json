@@ -1,0 +1,31 @@
+{
+  "name": "sublime-dx",
+  "version": "0.0.1",
+  "author": "Autr <g@sinnott.cc>",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^25.2.1",
+    "eslint": "^9.39.2",
+    "eslint-import-resolver-alias": "^1.1.2",
+    "eslint-import-resolver-node": "^0.3.9",
+    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-markdown": "^5.1.0",
+    "eslint-plugin-svelte": "^3.14.0",
+    "globals": "^17.3.0",
+    "svelte": "^5.49.2",
+    "svelte-eslint-parser": "^1.4.1",
+    "typescript": "^5.9.3",
+    "typescript-svelte-plugin": "^0.3.50"
+  },
+  "bin": "tools/cli.js",
+  "files": [ 
+    "tools/*",
+    "eslint.config.js",
+    "root.sublime-project"
+  ],
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
